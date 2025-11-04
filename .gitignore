@@ -43,10 +43,16 @@ client/web/build/assets
 
 /gocross
 /dist
-# But allow documentation and checksums in dist
+# But allow specific files in dist
+!/dist/
 !/dist/README.md
 !/dist/SHA256SUMS
 !/dist/MD5SUMS
+# Allow DERP server binaries
+!/dist/derper-linux-386
+!/dist/derper-linux-amd64
+!/dist/derper-linux-arm64
+!/dist/derper-linux-armv7
 
 # Ignore xcode userstate and workspace data
 *.xcuserstate
