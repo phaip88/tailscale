@@ -43,6 +43,10 @@ client/web/build/assets
 
 /gocross
 /dist
+# But allow documentation and checksums in dist
+!/dist/README.md
+!/dist/SHA256SUMS
+!/dist/MD5SUMS
 
 # Ignore xcode userstate and workspace data
 *.xcuserstate
